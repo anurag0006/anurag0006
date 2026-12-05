@@ -74,7 +74,7 @@ I build SaaS products and the search infrastructure behind them. I have 5+ years
 
 | Project | What it does |
 |---|---|
-| [india-payroll-calculator](https://github.com/anurag0006/india-payroll-calculator) | PF, ESI, gratuity, income tax and take-home pay for any salary in India |
+| [india-payroll-calculator](https://github.com/anurag0006/india-payroll-calculator) | PF, ESI, gratuity, income tax and take-home pay for any salary in India ([live calculator](https://anurag0006.github.io/india-payroll-calculator/)) |
 | [india-salary-data-2026](https://github.com/anurag0006/india-salary-data-2026) | Open CSV/JSON of 2026 salaries in India for 14 roles, compared with the US, UK, Canada and Australia |
 | [awesome-hiring-in-india](https://github.com/anurag0006/awesome-hiring-in-india) | Curated resources for companies hiring developers and employees in India |
 | [india-hiring-templates](https://github.com/anurag0006/india-hiring-templates) | Offer letter, employment, internship and contractor agreement templates for India |
