@@ -63,11 +63,22 @@ I build SaaS products and the search infrastructure behind them. I have 5+ years
 | [Custom software development](https://anuragkamboj.com/custom-software-development) | SaaS products, CRMs, ERPs and internal tools |
 | [AI automation](https://anuragkamboj.com/ai-automation) | Workflow automation, WhatsApp automation and AI agents |
 | [Cloud consulting](https://anuragkamboj.com/cloud-consulting) | AWS, DevOps, Kubernetes and cloud migration |
-| [Hire developers](https://anuragkamboj.com/hire-developers) | Dedicated and freelance developers for your project |
+| [Hire remote developers](https://anuragkamboj.com/hire-developers) | Dedicated and freelance developers from India for your project |
+| [Employer of record in India](https://anuragkamboj.com/employer-of-record-india) | Hire full-time employees and remote interns in India without an Indian entity, including IIT graduates |
 
 📍 2nd Floor, SGGS Bhawan, Plot No. 1, Madhya Marg, Sector 28A, Chandigarh 160002 ·
 [Find us on Google](https://share.google/kI5ybNAEZQxi6PYw6) ·
 [Get a quote](https://anuragkamboj.com/contact)
+
+## 🧩 Open source
+
+| Project | What it does |
+|---|---|
+| [india-payroll-calculator](https://github.com/anurag0006/india-payroll-calculator) | PF, ESI, gratuity, income tax and take-home pay for any salary in India |
+| [india-salary-data-2026](https://github.com/anurag0006/india-salary-data-2026) | Open CSV/JSON of 2026 salaries in India for 14 roles, compared with the US, UK, Canada and Australia |
+| [awesome-hiring-in-india](https://github.com/anurag0006/awesome-hiring-in-india) | Curated resources for companies hiring developers and employees in India |
+| [india-hiring-templates](https://github.com/anurag0006/india-hiring-templates) | Offer letter, employment, internship and contractor agreement templates for India |
+| [nextjs-seo-starter](https://github.com/anurag0006/nextjs-seo-starter) | Next.js starter with structured data, sitemaps, robots.txt and llms.txt |
 
 ## 🛠️ Tech stack
 
